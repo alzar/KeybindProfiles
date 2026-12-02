@@ -2,8 +2,8 @@
 ## Version: 2.0.0
 ## Author: Alzar
 ## Category: Utilities
-## Interface: 120105
-## X-Interface: 120105
+## Interface: 120107
+## X-Interface: 120107
 ## Notes: Create named keybind profiles with specialization-based auto loading
 ## SavedVariables: KeybindProfilesDB, BindProfilesDB_Global
 ## IconTexture: Interface\ICONS\ability_bastion_druid.tga
